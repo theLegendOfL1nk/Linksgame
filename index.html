@@ -1114,6 +1114,7 @@ function updatePlayer(player) {
 function drawPlayer(player) {
     fill(255, 255, 0);
     rect(player.pos.x, player.pos.y, player.width, player.height);
+if(millis()<50){player.pos.x=0;player.pos.y=260;}
 }
 
 
