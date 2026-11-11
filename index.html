@@ -1066,7 +1066,7 @@ function playerControls(player, data) {
     if(keys[68]) {
         player.vel.x += 0.3;
     }
-    if(keys[87] && player.ground && !data) {
+    if((keys[87]||keys[32])&& player.ground && !data) {
         player.vel.y = -8;
         player.ground = false;
         if(player.real && !lagFree) {
